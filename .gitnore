@@ -12,3 +12,6 @@ Desktop.ini
 # Temporary files
 *.tmp
 *.log
+
+# Internal 
+/github.code-workspace(readme repo).code-workspace
