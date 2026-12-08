@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103b2c">
+  <meta name="description" content="Pakistan Awareness Forum — independent research, public awareness and humanitarian initiatives. See beyond the surface.">
+  <title>Pakistan Awareness Forum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest:#103b2c; --forest2:#1b5940; --paper:#f5f2e9; --ink:#111710;
+      --lime:#d8f36a; --gold:#f2c65a; --white:#fffdf7; --muted:#5b655c;
+      --border:2.5px solid var(--ink); --shadow:5px 5px 0 var(--ink);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;color:var(--ink);font-family:"Space Grotesk",Arial,sans-serif;
+      background-color:var(--paper);
+      background-image:radial-gradient(#103b2c18 .8px,transparent .8px);
+      background-size:14px 14px;
+    }
+    a{color:inherit}
+    .shell{width:min(100% - 30px,700px);margin:auto;padding:24px 0 38px}
+    .hero{background:var(--forest);color:var(--white);border:var(--border);box-shadow:4px 4px 0 var(--ink);padding:17px 20px 16px;position:relative;overflow:hidden;margin-bottom:28px}
+    .brand-name{font-size:clamp(23px,5vw,32px);line-height:1.05;letter-spacing:-.055em;font-weight:700;max-width:520px}
+    .tagline{display:inline-block;margin-top:9px;color:var(--lime);font:500 10px "DM Mono",monospace;letter-spacing:.2em;text-transform:uppercase}
+    .intro{font-size:12px;line-height:1.5;color:#dce8df;max-width:500px;margin:10px 0 0}
+    .section-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:34px 0 12px}
+    .section-head h2{font-size:16px;letter-spacing:-.025em;text-transform:uppercase;margin:0}
+    .section-head span{font:10px "DM Mono",monospace;color:var(--muted);letter-spacing:.06em}
+    .links{display:grid;gap:10px}
+    .link{display:grid;grid-template-columns:39px 1fr 20px;align-items:center;gap:12px;min-height:72px;padding:12px 14px;
+      background:var(--white);border:var(--border);box-shadow:4px 4px 0 var(--ink);text-decoration:none;
+      transition:transform .12s ease,box-shadow .12s ease,background .12s ease}
+    .link:hover,.link:focus-visible{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink);background:#fff8dc;outline:none}
+    .link:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+    .number{width:37px;height:37px;display:grid;place-items:center;border:2px solid var(--ink);background:var(--lime);font:500 11px "DM Mono",monospace}
+    .link:nth-child(2) .number{background:#c5ddc9}
+    .link:nth-child(3) .number{background:var(--gold)}
+    .link:nth-child(4) .number{background:#d9c9f0}
+    .link:nth-child(5) .number{background:#f0b9a7}
+    .link-title{display:block;font-size:15px;font-weight:700;line-height:1.2}
+    .link-desc{display:block;color:var(--muted);font-size:11.5px;line-height:1.4;margin-top:4px}
+    .arrow{font-size:21px;font-weight:700;text-align:right}
+    .workflow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+    .step{background:#e6e2d7;border:2px solid var(--ink);padding:10px 9px;box-shadow:3px 3px 0 var(--ink)}
+    .step b{display:block;font:500 9px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+    .step span{display:block;font-size:13px;font-weight:700;margin-top:3px}
+    .about{display:grid;grid-template-columns:5px 1fr;gap:12px;margin-top:25px;padding:15px 16px;background:#e8e4d9;border:2px solid var(--ink)}
+    .about-bar{background:var(--forest)}
+    .about strong{display:block;font:500 10px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+    .about p{margin:0;color:#414c43;font-size:11.5px;line-height:1.6}
+    .contact{margin-top:19px;padding:15px 16px;background:var(--lime);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+    .contact-label{font:500 9px "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+    .contact-row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+    .contact a{font-size:14px;font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+    .contact .arrow{flex:none}
+    footer{display:flex;justify-content:space-between;gap:12px;margin-top:25px;padding-top:13px;border-top:2px solid var(--ink);color:var(--muted);font:9px "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+    footer span:last-child{text-align:right}
+    @media(max-width:480px){
+      .shell{width:min(100% - 24px,700px);padding-top:17px}
+      .hero{padding:15px 15px 14px;margin-bottom:24px}
+      .brand-name{font-size:25px}
+      .tagline{font-size:9px;letter-spacing:.16em}
+      .stamp{text-align:left}
+      .link{grid-template-columns:35px 1fr 17px;gap:10px;padding:11px}
+      .number{width:34px;height:34px}
+      .link-title{font-size:14px}
+      .link-desc{font-size:11px}
+      footer{flex-direction:column}
+      footer span:last-child{text-align:left}
+    }
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div class="brand-name">Pakistan Awareness Forum</div>
+      <div class="tagline">See beyond the surface.</div>
+      <p class="intro">Independent research and public awareness on Pakistan’s history, society, governance and geopolitical context.</p>
+    </header>
+
+    <section aria-labelledby="explore">
+      <div class="section-head">
+        <h2 id="explore">Explore the forum</h2>
+        <span>OFFICIAL LINKS / 05</span>
+      </div>
+      <nav class="links" aria-label="Pakistan Awareness Forum links">
+        <a class="link" href="https://www.instagram.com/PakistanAwarenessForum/" target="_blank" rel="noopener noreferrer">
+          <span class="number">01</span>
+          <span><span class="link-title">PAF Instagram</span><span class="link-desc">Follow Pakistan Awareness Forum for research, explainers and updates</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link" href="https://github.com/PakistanAwarenessForum" target="_blank" rel="noopener noreferrer">
+          <span class="number">02</span>
+          <span><span class="link-title">Research &amp; Resources</span><span class="link-desc">PAF on GitHub — public documentation, research resources and project materials</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link" href="https://forms.gle/4eCpUiMB8VPj683M9" target="_blank" rel="noopener noreferrer">
+          <span class="number">03</span>
+          <span><span class="link-title">Join PAF</span><span class="link-desc">Contributor application form — learn how to take part in the forum’s work</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link" href="https://www.instagram.com/pakistanhumanitarianforum/" target="_blank" rel="noopener noreferrer">
+          <span class="number">04</span>
+          <span><span class="link-title">Humanitarian Initiative</span><span class="link-desc">Pakistan Humanitarian Forum — PAF’s humanitarian initiative and community support work</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link" href="mailto:dealt_barterer562@simplelogin.com">
+          <span class="number">05</span>
+          <span><span class="link-title">Contact PAF</span><span class="link-desc">For general enquiries and official correspondence</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </section>
+
+    <section aria-label="How PAF works">
+      <div class="section-head">
+        <h2>How we work</h2>
+        <span>EDITORIAL WORKFLOW</span>
+      </div>
+      <div class="workflow">
+        <div class="step"><b>01 / Collect</b><span>Research</span></div>
+        <div class="step"><b>02 / Assess</b><span>Verify</span></div>
+        <div class="step"><b>03 / Share</b><span>Publish</span></div>
+      </div>
+    </section>
+
+    <aside class="about">
+      <span class="about-bar" aria-hidden="true"></span>
+      <div>
+        <strong>About Pakistan Awareness Forum</strong>
+        <p>PAF is independent, non-partisan and volunteer-run. It is not affiliated with any political party, government or state institution. Research draws on third-party sources and verification where possible. Published material distinguishes documented facts, allegations and analysis; contributor views may differ.</p>
+      </div>
+    </aside>
+
+    <footer>
+      <span>Independent · Non-partisan · Volunteer-run</span>
+      <span>Pakistan Awareness Forum © 2026</span>
+    </footer>
+  </main>
+</body>
+</html>
